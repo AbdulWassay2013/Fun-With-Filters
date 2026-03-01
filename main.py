@@ -1,0 +1,6 @@
+x = ord("A")
+b = ord("a")
+y = ord("5")
+print(x)
+print(b)
+print(y)
